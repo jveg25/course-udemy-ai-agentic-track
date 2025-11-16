@@ -77,14 +77,14 @@ class Me:
 
     def __init__(self):
         self.openai = OpenAI()
-        self.name = "Ed Donner"
-        reader = PdfReader("me/linkedin.pdf")
+        self.name = "Jesus Vega"
+        reader = PdfReader("me/linkedin_jveg.pdf")
         self.linkedin = ""
         for page in reader.pages:
             text = page.extract_text()
             if text:
                 self.linkedin += text
-        with open("me/summary.txt", "r", encoding="utf-8") as f:
+        with open("me/summary_jveg.txt", "r", encoding="utf-8") as f:
             self.summary = f.read()
 
 
